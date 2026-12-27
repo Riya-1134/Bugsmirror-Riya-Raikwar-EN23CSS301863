@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Device Risk Checker</string>
+
+    <string name="scan_device">Scan device</string>
+    <string name="scan_hint">Tap Scan device to check this phone</string>
+    <string name="scanning">Scanning…</string>
+    <string name="score_format">Score: %1$d / 100</string>
+    <string name="no_findings">No problems found.</string>
+
+    <string name="search">Search</string>
+    <string name="search_hint">Camera, SMS, Location</string>
+    <string name="search_intro">Type permission names separated by commas, then tap Search.</string>
+    <string name="searching">Searching…</string>
+    <string name="empty_search">Please type at least one name, for example: Camera, SMS</string>
+    <string name="not_recognised">Not recognised: %1$s</string>
+    <string name="no_apps_found">No apps found for those names.</string>
+    <string name="apps_found">%1$d apps found. Tap one to open its App info.</string>
+    <string name="matched_format">Matched: %1$s</string>
+    <string name="system_tag">System</string>
+    <string name="could_not_open">Could not open App info for this app</string>
+</resources>

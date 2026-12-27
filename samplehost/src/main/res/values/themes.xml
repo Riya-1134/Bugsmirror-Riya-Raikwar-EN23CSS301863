@@ -1,0 +1,4 @@
+<resources>
+    <!-- Material 3 theme without the top action bar; follows the phone's light/dark setting. -->
+    <style name="Theme.AndroidRiyaRaikwar" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>

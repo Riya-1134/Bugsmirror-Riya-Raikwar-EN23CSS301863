@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        Package visibility (Android 11+). We do NOT use the "query all packages" permission.
+        Instead we declare which kinds of apps we need to see. Android merges this
+        block into the host app's manifest, so the host app adds nothing itself.
+    -->
+    <queries>
+        <!-- Every app that has a launcher icon (apps the user can open). -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+
+        <!-- Every app that ships an accessibility service. -->
+        <intent>
+            <action android:name="android.accessibilityservice.AccessibilityService" />
+        </intent>
+    </queries>
+
+</manifest>
